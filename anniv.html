@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyeux Anniversaire Mawa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="anniversaire-mawa.css">
+</head>
+<body>
+    <div class="card">
+        <h1>Joyeux Anniversaire, Mawa !</h1>
+        <div class="photos">
+            <img src="./Image/Image 1.jpeg" alt="Photo 1" class="photo">
+            <img src="./Image/Image 2.jpeg" alt="Photo 2" class="photo">
+            <img src="./Image/Image 3.jpeg" alt="Photo 3" class="photo">
+            <img src="./Image/Image 4.jpeg" alt="Photo 4" class="photo">
+        </div>
+        <div class="message">
+            <p>Ma chère Mawa,</p>
+            <p>En ce 6 mars 2026, toute la joie que tu apportes au monde
+            se rassemble pour te souhaiter une journée exceptionnelle.</p>
+            <p>Que cette nouvelle année de vie soit remplie de rires, de réussite
+            et d'amour. Tu es une personne incroyable et je suis très heureux(se) de
+            pouvoir célébrer ce jour à tes côtés.</p>
+            <p>Qu'Allah veille sur notre relation et nous bénisse à chaque étape.</p>
+            <p>Puisse chaque instant être à la hauteur de tes rêves.</p>
+            <p>Avec tout mon amour,<br><strong>MHK</strong></p>
+        </div>
+        <div class="footer">
+            <small>06 mars 2026</small>
+        </div>
+    </div>
+</body>
+<style>
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    /* green to light gold gradient */
+    background: linear-gradient(135deg, #a8e6cf 0%, #d4af37 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    color: #333;
+}
+
+.card {
+    background: #fff;
+    padding: 50px 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    max-width: 800px;
+    width: 90%;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #d4af37;
+    transition: transform 0.3s ease;
+}
+.photo:hover {
+    transform: scale(1.05);
+}
+
+.message p {
+    margin: 15px 0;
+    font-size: 1.1em;
+    line-height: 1.5;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #666;
+}
+</style>
+</html>
